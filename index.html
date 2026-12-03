@@ -5,71 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
 <title>ghosted.technologies</title>
-<meta name="description" content="ghosted.technologies publishes books, apps and other tech projects, including the Ladon security camera app and the Cerberus password manager.">
+<meta name="description" content="ghosted.technologies publishes apps, books and other tech projects, including the Ladon security camera app and the Cerberus password manager.">
+<link rel="canonical" href="https://petedjenkinsauthor.github.io/ghosted-technologies/">
+<meta property="og:title" content="ghosted.technologies">
+<meta property="og:description" content="ghosted.technologies publishes apps, books and other tech projects, including the Ladon security camera app and the Cerberus password manager.">
+<meta property="og:image" content="https://petedjenkinsauthor.github.io/ghosted-technologies/ghost-logo.png">
+<meta name="theme-color" content="#000000">
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@500;700&display=swap">
-<style>
-/* VOICE occasion: a small publisher's front door, quiet and a little eerie
-   IDEA a publisher's imprint page: the name, then the list of what it has published
-   PICTURE Pete's ghost logo dissolving into binary, large beside the name
-   COLOUR black ground, white ink, icy cyan #3cc8ea from the logo leads; each app keeps its own colour
-   TYPE Orbitron (lowercase wordmark) + Inter
-   LAYOUT laptop: mark + name left, short intro right; then catalogue rows; phone: stacked */
-:root{color-scheme:dark;--bg:#000;--card:#070d12;--line:#14303c;--ink:#f2f8fb;--muted:#9db4bf;--cyan:#3cc8ea;--blue:#1E7BFF;--pink:#E8338F;--purple:#8B2FD9}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-a{color:#7fdcf5}
-a:hover{color:#fff}
-.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:1120px;margin:0 auto}
-h2{font:700 clamp(24px,3vw,34px)/1.1 Orbitron,sans-serif;margin:0 0 8px;letter-spacing:.01em}
-p{margin:0 0 12px}
-.muted{color:var(--muted)}
-nav.top{display:flex;gap:6px 20px;flex-wrap:wrap;justify-content:flex-end;font-size:15px;padding-top:max(16px,env(safe-area-inset-top,0px))}
-nav.top a{color:var(--muted);text-decoration:none}
-nav.top a:hover{color:var(--ink)}
-.hero{display:grid;gap:clamp(20px,4vw,56px);align-items:center;grid-template-columns:minmax(0,1fr)}
-@media(min-width:820px){.hero{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}}
-.logo{width:min(100%,420px);margin:0 auto;filter:drop-shadow(0 0 30px rgba(60,200,234,.25))}
-.logo{animation:float 6s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-6px)}}
-.wordmark{font:500 clamp(26px,3.8vw,48px)/1.08 Orbitron,sans-serif;margin:0 0 20px;color:#fff;text-shadow:0 0 6px rgba(60,200,234,.95),0 0 22px rgba(60,200,234,.6),0 0 44px rgba(60,200,234,.35)}
-@media(max-width:819px){.wordmark{text-align:center}}
-.intro{max-width:34em;font-size:clamp(17px,1.7vw,20px);color:#d6e6ee;margin:0}
-.cat{display:grid;gap:16px}
-.item{display:grid;gap:18px;grid-template-columns:72px minmax(0,1fr);align-items:start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
-@media(min-width:720px){.item{grid-template-columns:96px minmax(0,1fr) auto;align-items:center}}
-.item img,.item .icon{width:72px;height:72px;border-radius:16px;object-fit:cover}
-@media(min-width:720px){.item img,.item .icon{width:96px;height:96px;border-radius:20px}}
-.item h3{margin:0 0 4px;font:700 22px Orbitron,sans-serif;letter-spacing:.04em}
-.item p{margin:0;color:var(--muted)}
-.kind{font-size:14px;color:var(--cyan);margin-bottom:4px}
-.links{display:flex;gap:10px;flex-wrap:wrap;grid-column:1/-1}
-@media(min-width:720px){.links{grid-column:auto;justify-content:flex-end}}
-.btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border-radius:12px;font-weight:600;text-decoration:none;color:#fff;background:linear-gradient(90deg,var(--pink),var(--purple));white-space:nowrap}
-.btn.blue{background:linear-gradient(90deg,#1E7BFF,#5b3cff)}
-.btn.ghostbtn{background:transparent;border:1px solid #2a4a58;color:var(--ink)}
-.btn:hover{filter:brightness(1.12);color:#fff}
-.cerberus{background:linear-gradient(135deg,#0c0c0d,#000 60%,#1a0508);border-color:rgba(220,20,60,.45)}
-.cerberus .kind{color:#ff5a6e}
-.cerberus h3{color:#DC143C;letter-spacing:.12em}
-.cerberus p{color:#c9ccd2}
-.btn.red{background:linear-gradient(90deg,#DC143C,#800000)}
-.btn.redline{border-color:rgba(220,20,60,.55)}
-footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
-footer .wrap{display:flex;gap:12px 32px;flex-wrap:wrap;justify-content:space-between}
-@media(prefers-reduced-motion:reduce){.logo{animation:none}html{scroll-behavior:auto}}
-</style>
+<link rel="stylesheet" href="site.css?v=2">
+<script src="site.js?v=2" defer></script>
 </head>
 <body>
-
-<div class="band" style="padding-block:0">
-  <nav class="top wrap"><a href="#apps">Apps</a><a href="#contact">Contact</a></nav>
-</div>
-
-<header class="band">
+<header class="nav"><div class="wrap"><a class="brand" href="index.html"><img src="favicon.png" alt="" width="34" height="34">ghosted.technologies</a><nav><a href="index.html" aria-current="page">Home</a><a href="index.html#apps">Apps</a><a href="donate.html" class="don">Donate</a><a href="about.html">About Us</a><a href="index.html#contact">Contact</a></nav></div></header>
+<main>
+<section class="band">
   <div class="wrap hero">
     <img class="logo" src="ghost-logo.png" alt="ghosted.technologies ghost logo, dissolving into binary code">
     <div>
@@ -77,7 +28,7 @@ footer .wrap{display:flex;gap:12px 32px;flex-wrap:wrap;justify-content:space-bet
       <p class="intro">An independent publisher of apps, books and other tech projects. Everything here is made by one person, built to be useful, and released under the ghosted.technologies name.</p>
     </div>
   </div>
-</header>
+</section>
 
 <section class="band" id="apps" style="padding-top:0">
   <div class="wrap">
@@ -118,13 +69,12 @@ footer .wrap{display:flex;gap:12px 32px;flex-wrap:wrap;justify-content:space-bet
     <p>For help with an app, press questions or anything else, email <a href="mailto:ghosted.technologies@proton.me">ghosted.technologies@proton.me</a>.</p>
   </div>
 </section>
-
-<footer class="band" style="padding-block:28px">
-  <div class="wrap">
-    <span>© 2026 ghosted.technologies</span>
-    <span><a href="https://petedjenkinsauthor.github.io/ladon/">Ladon</a> · <a href="https://petedjenkinsauthor.github.io/cerberus/">Cerberus</a> · <a href="https://github.com/peteDJenkinsAuthor">GitHub</a></span>
-  </div>
-</footer>
-
+</main>
+<footer class="site band"><div class="wrap fwrap">
+<div class="fcol"><a class="brand" href="index.html"><img src="favicon.png" alt="" width="30" height="30">ghosted.technologies</a><p style="margin:8px 0 0">Apps, books and tech, made independently.</p></div>
+<div class="fcol"><h4>Apps</h4><a href="https://petedjenkinsauthor.github.io/ladon/">Ladon</a><a href="https://petedjenkinsauthor.github.io/cerberus/">Cerberus</a></div>
+<div class="fcol"><h4>Company</h4><a href="about.html">About Us</a><a href="donate.html">Donate</a><a href="mailto:ghosted.technologies@proton.me">Email us</a><a href="sitemap.xml">Sitemap</a></div>
+<div class="fcol"><h4>Legal</h4><a href="https://petedjenkinsauthor.github.io/ladon/privacy.html">Ladon privacy</a><a href="https://petedjenkinsauthor.github.io/cerberus/privacy.html">Cerberus privacy</a></div>
+</div><div class="wrap fbottom">&copy; 2026 ghosted.technologies. All rights reserved.</div></footer>
 </body>
 </html>
