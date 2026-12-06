@@ -84,3 +84,14 @@ footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:14px;p
 .fcol a{color:var(--muted);text-decoration:none}
 .fcol a:hover{color:var(--ink)}
 .fbottom{margin-top:28px;padding-top:18px;border-top:1px solid var(--line)}
+
+/* footer: wide brand block on the left, three equal link columns against the right edge */
+footer.site .fwrap{display:grid;grid-template-columns:minmax(0,1fr) repeat(3,minmax(110px,170px));column-gap:clamp(20px,3vw,40px);row-gap:24px;align-items:start}
+footer.site .fbrand{max-width:360px}
+footer.site .brand img{flex:none}
+@media (max-width:720px){footer.site .fwrap{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:16px}footer.site .fbrand{grid-column:1/-1;max-width:none}}
+
+/* footer headings and copyright line match the Cerberus site */
+footer.site h4{font:700 12px Orbitron,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:4px 0 10px}
+footer.site .fbrand p{margin:10px 0 0;max-width:320px}
+footer.site .fbottom{display:block;text-align:center;font-size:13px}
