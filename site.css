@@ -108,3 +108,6 @@ footer.site .fcontact li{margin:0}
 
 /* Footer col 1 widened 50% (Dec 6): link columns shrink to their content, col 1 takes the rest */
 @media (min-width:721px){footer.site .fwrap{grid-template-columns:minmax(0,1fr) repeat(3,max-content);column-gap:28px}footer.site .fbrand{padding-right:0}}
+/* Subtle hover on boxes (Dec 6): border lifts a shade, soft cyan glow, no movement */
+.item,.panel{transition:border-color .2s ease,box-shadow .2s ease}
+@media (hover:hover){.item:hover,.panel:hover{border-color:#24566a;box-shadow:0 8px 24px rgba(0,0,0,.35),0 0 14px rgba(60,200,234,.12)}}
